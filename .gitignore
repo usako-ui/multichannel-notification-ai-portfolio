@@ -1,0 +1,51 @@
+# 環境変数（APIキー・シークレット）
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Claude Code 内部指示ファイル（公開リポジトリに含めない）
+CLAUDE.md
+tasks.md
+
+# 差分説明メモ（Git 管理外・別経路で共有）
+docs/change-log.md
+
+# Phase 2 継続提案書（クライアント個別配布用・LINE 等で共有・公開しない）
+docs/proposal-phase2.md
+
+# 講座提供のテスト CSV（納品成果物ではないためリポジトリに含めない・ローカル参照のみ）
+docs/case5-test-inquiries.csv
+
+# Next.js
+.next/
+out/
+build/
+
+# 依存関係
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# エディタ
+.vscode/
+.idea/
+*.swp
+
+# Claude Code 内部設定（ユーザー個人環境依存）
+.claude/
+
+# ログ
+*.log
+npm-debug.log*
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+agent-brief.md
